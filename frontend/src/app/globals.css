@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --bg-forest: #112A18;
+  --bg-elevated: #183821;
+  --bg-editorial: #F4F6F4;
+  --bg-studio: #E6EAE7;
+  --accent-lime: #D2F33C;
+  --accent-lime-hover: #C2E625;
+  --text-on-lime: #0D2012;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-light: #DCE2DD;
+}
+
+@theme inline {
+  --color-forest: var(--bg-forest);
+  --color-forest-elevated: var(--bg-elevated);
+  --color-editorial: var(--bg-editorial);
+  --color-studio: var(--bg-studio);
+  --color-lime: var(--accent-lime);
+  --color-lime-hover: var(--accent-lime-hover);
+  --color-ink-lime: var(--text-on-lime);
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display-tight {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+/* Custom range slider for Day 0 -> Day 14 timeline */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -5px;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #D2F33C;
+  border: 2px solid #0D2012;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].studio-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #D2F33C;
+  border: 2px solid #0D2012;
+}
+
+.leaflet-container {
+  background-color: #0d1f14;
+}
+
+.radar-dark-tiles {
+  filter: invert(100%) hue-rotate(180deg) brightness(90%) contrast(95%) saturate(55%);
+}
